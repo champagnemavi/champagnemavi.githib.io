@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For Cassandra, My Love — From Your Baby</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600;1,700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="sparkles" aria-hidden="true"></canvas>
+
+  <button type="button" class="effects-btn" id="effectsBtn">|| Pause effects</button>
+
+  <main class="container">
+    <!-- 1. SEALED ENVELOPE SCREEN -->
+    <section class="envelope-view" id="envelopeView">
+      <p class="eyebrow">A LOVE CARD FOR</p>
+      <h1 class="hero-name">Cassandra <span>my love</span></h1>
+      <p class="hero-from">with love, your baby</p>
+
+      <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Open card">
+        <div class="envelope-flap">
+          <div class="flap-ornament"><span></span><i>◇</i><span></span></div>
+          <p>our sweet moments, just for you</p>
+        </div>
+
+        <button type="button" class="wax-seal" id="waxSeal" aria-label="Press the seal to open">
+          <span>C</span>
+        </button>
+
+        <div class="envelope-bottom">
+          <em>Sealed with love</em>
+          <span>Especially for you <b>✦</b></span>
+        </div>
+      </div>
+
+      <p class="open-hint">Press the seal to open</p>
+    </section>
+
+    <!-- 2. CARD DECK SCREEN -->
+    <section class="deck-view" id="deckView" hidden>
+      <article class="card" id="card"></article>
+
+      <nav class="controls" aria-label="Card navigation">
+        <button type="button" class="btn-outline" id="prevBtn">← Prev</button>
+        <span class="counter" id="counter">1 / 12</span>
+        <button type="button" class="btn-gold" id="nextBtn">Next →</button>
+      </nav>
+
+      <button type="button" class="btn-outline btn-small" id="closeCardBtn">Close envelope</button>
+    </section>
+  </main>
+
+  <!-- Simple tap-to-zoom photo overlay -->
+  <div class="lightbox" id="lightbox" hidden>
+    <img id="lightboxImg" src="" alt="">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
